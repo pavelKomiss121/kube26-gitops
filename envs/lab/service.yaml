@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: app26
+spec:
+  selector:
+    app: app26
+  ports:
+    - name: http
+      port: 8080
+      targetPort: http
